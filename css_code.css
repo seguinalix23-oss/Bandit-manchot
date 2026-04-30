@@ -1,0 +1,56 @@
+h1{
+    color:white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size : 24px;
+}
+
+/* correspond à la machine*/
+#ma_machine{
+    width: 300px;
+    background-color: #b36700;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centre les éléments horizontalement */
+    gap: 20px;
+}
+
+/* correspond à l'écran où il y a 3 rouleaux*/
+.ecran{
+    display: flex;       /* Aligne les rouleaux horizontalement */
+    justify-content: center;
+    gap: 10px;           /* Espace entre les rectangles */
+    background: #edeaea;    /* Fond sombre pour faire ressortir les symboles */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/*correspond aux trois rouleaux où se trouvent les possibilités de résultats */
+.rouleau1,.rouleau2,.rouleau3{
+    width : 80px;
+    height: 100px;
+    border: 2px solid black;
+    display: flex;       /* Centre le texte ($ ou 7) dans le rectangle */
+    align-items: center;
+    justify-content: center;
+    font-size : 2rem
+}
+
+
+#boutonJouer{
+    width: 70px;
+    height: 50px;
+    background-color: red;
+    color : white;
+    font-family : Verdana;
+    border: 2px solid #b36700;
+    cursor:pointer;
+}
+
+/* Petit effet visuel pendant que ça tourne */
+.en-train-de-tourner {
+    opacity: 0.5;
+    transform: scale(1.1);
+    filter: blur(2px); /* Un léger flou pour simuler la vitesse */
+    transition: all 0.2s;
+}
